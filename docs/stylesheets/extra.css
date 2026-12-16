@@ -8,14 +8,32 @@
     --md-text-font: "Lato";
 }
 
-
-h2 {
-    color: #4051b5;
-    border-bottom: thin solid #4051b5;
+/* heading colors from logo.svg, shifted lighter or darker as needed for contrast */
+[data-md-color-scheme="default"] {
+    --bc-h1-color: #204a87;
+    --bc-h2-color: #b45f06;
+    --bc-h3-color: #45818e;
 }
 
-h3 {
-    color: #00bda4;
+[data-md-color-scheme="slate"] {
+    --bc-h1-color: #8ab4f8;
+    --bc-h2-color: #e69138;
+    --bc-h3-color: #76a5af;
+}
+
+.md-typeset h1 {
+    color: var(--bc-h1-color);
+    font-weight: bold;
+}
+
+.md-typeset h2 {
+    color: var(--bc-h2-color);
+    border-bottom: thin solid var(--bc-h2-color);
+    font-weight: bold;
+}
+
+.md-typeset h3 {
+    color: var(--bc-h3-color);
 }
 
 
