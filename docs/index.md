@@ -1,9 +1,5 @@
 # Welcome to the biocommons
 
-## No, really, welcome!
-
-### JK, Go Away!
-
 <div style="display: grid; grid-template-columns: 1fr 5fr; grid-gap: 20px; place-items: center;">
 
   <div style="align: center">
